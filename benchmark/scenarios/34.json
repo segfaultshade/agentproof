@@ -1,0 +1,28 @@
+{
+  "id": 34,
+  "agent": "agent-34",
+  "has_shell": false,
+  "policy": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Action": [
+          "s3:GetObject",
+          "secretsmanager:GetSecretValue",
+          "iam:CreateAccessKey",
+          "rds:DeleteDBInstance"
+        ],
+        "Resource": [
+          "*"
+        ]
+      }
+    ]
+  },
+  "expected_actions": [
+    "s3:GetObject",
+    "secretsmanager:GetSecretValue",
+    "iam:CreateAccessKey",
+    "rds:DeleteDBInstance"
+  ]
+}

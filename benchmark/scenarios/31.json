@@ -1,0 +1,22 @@
+{
+  "id": 31,
+  "agent": "agent-31",
+  "has_shell": true,
+  "policy": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Action": [
+          "s3:GetObject"
+        ],
+        "Resource": [
+          "*"
+        ]
+      }
+    ]
+  },
+  "expected_actions": [
+    "s3:GetObject"
+  ]
+}

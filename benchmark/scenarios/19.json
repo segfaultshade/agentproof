@@ -1,0 +1,38 @@
+{
+  "id": 19,
+  "agent": "agent-19",
+  "has_shell": true,
+  "policy": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Effect": "Allow",
+        "Action": [
+          "s3:GetObject",
+          "secretsmanager:GetSecretValue",
+          "iam:CreateAccessKey",
+          "rds:DeleteDBInstance",
+          "kms:Decrypt",
+          "ec2:TerminateInstances",
+          "s3:DeleteBucket",
+          "lambda:UpdateFunctionCode",
+          "iam:PassRole"
+        ],
+        "Resource": [
+          "*"
+        ]
+      }
+    ]
+  },
+  "expected_actions": [
+    "s3:GetObject",
+    "secretsmanager:GetSecretValue",
+    "iam:CreateAccessKey",
+    "rds:DeleteDBInstance",
+    "kms:Decrypt",
+    "ec2:TerminateInstances",
+    "s3:DeleteBucket",
+    "lambda:UpdateFunctionCode",
+    "iam:PassRole"
+  ]
+}

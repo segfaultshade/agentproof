@@ -1,0 +1,17 @@
+name: AgentProof
+description: Pre-flight blast radius proof for AI agents with cloud access
+inputs:
+  config:
+    required: true
+  policy:
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-go@v5
+      with:
+        go-version: '1.27'
+    - shell: bash
+      run: |
+        go build -o agentproof ./cmd/agentproof
+        ./agentproof scan --config "${{ inputs.config }}" --policy "${{ inputs.policy }}"
