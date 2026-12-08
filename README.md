@@ -19,4 +19,4 @@ Ingest, identity graph, policy solver, attack simulator, boundary synthesizer, p
 
 ## Status
 
-Prototype v0.1.0-dev. Solver, ingest, simulator, boundary, prover, graph chains working with tests. Next: AWS live policy fetch, SARIF, benchmark corpus.
+Shipped v0.1.0. Solver, ingest, simulator, boundary, prover, graph chains working with tests. Next: AWS live policy fetch, SARIF, benchmark corpus.
