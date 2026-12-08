@@ -1,3 +1,4 @@
 .secrets/
 dist/
-agentproof
+/agentproof
+/agentproof.exe
