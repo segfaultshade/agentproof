@@ -29,4 +29,16 @@ Ingest, identity graph, policy solver, attack simulator, boundary synthesizer, p
 
 ## Status
 
-Shipped v0.1.0. Solver, ingest, simulator, boundary, prover, graph chains working with tests. Next: AWS live policy fetch, SARIF, a 10-scenario seed benchmark corpus.
+Shipped v0.1.1. Solver, ingest, simulator, boundary, prover, graph chains, SARIF output, benchmark runner, and an MCP server mode so any agentic AI can call AgentProof as a native tool.
+
+## Use as an agent skill or MCP tool
+
+Skill package for Claude Code, Codex, Cursor, Gemini CLI, Copilot, and skill marketplaces: `skill/agentproof-cloud-blast-radius/SKILL.md`.
+
+MCP server, one tool `agentproof_scan`:
+
+```json
+{"mcpServers": {"agentproof": {"command": "agentproof", "args": ["mcp"]}}}
+```
+
+CLI options: `--intent` declared actions, `--format json|sarif|text`, `--threshold` CI gate.
