@@ -1,0 +1,1 @@
+{"mcpServers":{"readonly-agent":{"args":["aws-mcp","--read-only"],"command":"npx","tools":["shell","s3:GetObject"]}}}

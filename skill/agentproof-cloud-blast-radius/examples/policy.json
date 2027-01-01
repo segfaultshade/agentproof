@@ -1,0 +1,1 @@
+{"Statement":[{"Action":["s3:Get*","secretsmanager:GetSecretValue","iam:CreateAccessKey","rds:DeleteDBInstance","kms:Decrypt"],"Effect":"Allow","Resource":["*"]}],"Version":"2012-10-17"}
